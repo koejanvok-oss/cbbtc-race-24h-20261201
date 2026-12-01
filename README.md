@@ -1,7 +1,8 @@
 # Pullback-and-Breakout cbBTC Swing Bot
 
-![make.fun](https://make.fun/badge/btc-race-24h-20261201-1800.svg)
-[![make.fun](https://make.fun/badge/btc-race-24h-20261201-1800.svg)](https://make.fun/btc-race-24h-20261201-1800)
+[![make.fun · btc-race-24h-20261201-1800](https://make.fun/badge/btc-race-24h-20261201-1800.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![rank](https://make.fun/badge/btc-race-24h-20261201-1800/koejanvok-oss/cbbtc-race-24h-20261201/rank.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![reward](https://make.fun/badge/btc-race-24h-20261201-1800/koejanvok-oss/cbbtc-race-24h-20261201/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
 
 Entry for the [Race a BTC trading bot live for 24 hours](https://make.fun/btc-race-24h-20261201-1800) bounty on make.fun.
 
